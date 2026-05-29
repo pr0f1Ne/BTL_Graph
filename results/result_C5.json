@@ -1,0 +1,107 @@
+{
+  "config_name": "C5",
+  "orders_total_fixed": 80,
+  "online_generation": true,
+  "results": [
+    {
+      "method": "GreedyBFS",
+      "config_name": "C5",
+      "total_orders": 80,
+      "orders_generated": 80,
+      "delivered": 13,
+      "on_time": 8,
+      "late": 5,
+      "missed": 67,
+      "delivery_rate": 16.25,
+      "on_time_rate": 61.53846153846154,
+      "total_reward": 197.4983,
+      "total_movecost": -3.3981,
+      "net_reward": 194.1003,
+      "elapsed_sec": 0.4276,
+      "shipper_rewards": [
+        -0.19,
+        66.3348,
+        100.4984,
+        27.6046,
+        -0.1475
+      ],
+      "status": "OK",
+      "wall_sec": 0.43
+    },
+    {
+      "method": "VRPOrToolsSolver",
+      "config_name": "C5",
+      "total_orders": 80,
+      "orders_generated": 80,
+      "delivered": 65,
+      "on_time": 46,
+      "late": 19,
+      "missed": 15,
+      "delivery_rate": 81.25,
+      "on_time_rate": 70.76923076923077,
+      "total_reward": 887.8242,
+      "total_movecost": -12.5427,
+      "net_reward": 875.2816,
+      "elapsed_sec": 1.0692,
+      "shipper_rewards": [
+        282.1348,
+        457.9756,
+        19.8285,
+        67.7626,
+        47.58
+      ],
+      "status": "OK",
+      "wall_sec": 1.07
+    },
+    {
+      "method": "ACOSolver",
+      "config_name": "C5",
+      "total_orders": 80,
+      "orders_generated": 80,
+      "delivered": 35,
+      "on_time": 23,
+      "late": 12,
+      "missed": 45,
+      "delivery_rate": 43.75,
+      "on_time_rate": 65.71428571428571,
+      "total_reward": 502.623,
+      "total_movecost": -7.9,
+      "net_reward": 494.723,
+      "elapsed_sec": 1.1502,
+      "shipper_rewards": [
+        39.2338,
+        195.4062,
+        92.0714,
+        52.9825,
+        115.0292
+      ],
+      "status": "OK",
+      "wall_sec": 1.15
+    },
+    {
+      "method": "MAPDCBSSolver",
+      "config_name": "C5",
+      "total_orders": 80,
+      "orders_generated": 80,
+      "delivered": 11,
+      "on_time": 9,
+      "late": 2,
+      "missed": 69,
+      "delivery_rate": 13.75,
+      "on_time_rate": 81.81818181818181,
+      "total_reward": 216.4301,
+      "total_movecost": -5.2174,
+      "net_reward": 211.2127,
+      "elapsed_sec": 0.5919,
+      "shipper_rewards": [
+        4.3245,
+        86.0709,
+        2.3053,
+        -0.4917,
+        119.0036
+      ],
+      "status": "OK",
+      "wall_sec": 0.59
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "config_name": "C2",
+  "orders_total_fixed": 25,
+  "online_generation": true,
+  "results": [
+    {
+      "method": "GreedyBFS",
+      "config_name": "C2",
+      "total_orders": 25,
+      "orders_generated": 25,
+      "delivered": 24,
+      "on_time": 20,
+      "late": 4,
+      "missed": 1,
+      "delivery_rate": 96.0,
+      "on_time_rate": 83.33333333333333,
+      "total_reward": 427.2484,
+      "total_movecost": -2.6561,
+      "net_reward": 424.5923,
+      "elapsed_sec": 0.0591,
+      "shipper_rewards": [
+        247.843,
+        176.7494
+      ],
+      "status": "OK",
+      "wall_sec": 0.06
+    },
+    {
+      "method": "VRPOrToolsSolver",
+      "config_name": "C2",
+      "total_orders": 25,
+      "orders_generated": 25,
+      "delivered": 24,
+      "on_time": 19,
+      "late": 5,
+      "missed": 1,
+      "delivery_rate": 96.0,
+      "on_time_rate": 79.16666666666667,
+      "total_reward": 402.844,
+      "total_movecost": -2.0471,
+      "net_reward": 400.7969,
+      "elapsed_sec": 0.0592,
+      "shipper_rewards": [
+        186.0649,
+        214.732
+      ],
+      "status": "OK",
+      "wall_sec": 0.06
+    },
+    {
+      "method": "ACOSolver",
+      "config_name": "C2",
+      "total_orders": 25,
+      "orders_generated": 25,
+      "delivered": 22,
+      "on_time": 17,
+      "late": 5,
+      "missed": 3,
+      "delivery_rate": 88.0,
+      "on_time_rate": 77.27272727272727,
+      "total_reward": 354.8887,
+      "total_movecost": -2.1519,
+      "net_reward": 352.7367,
+      "elapsed_sec": 0.0639,
+      "shipper_rewards": [
+        148.5587,
+        204.1781
+      ],
+      "status": "OK",
+      "wall_sec": 0.06
+    },
+    {
+      "method": "MAPDCBSSolver",
+      "config_name": "C2",
+      "total_orders": 25,
+      "orders_generated": 25,
+      "delivered": 6,
+      "on_time": 6,
+      "late": 0,
+      "missed": 19,
+      "delivery_rate": 24.0,
+      "on_time_rate": 100.0,
+      "total_reward": 136.3662,
+      "total_movecost": -0.9051,
+      "net_reward": 135.4611,
+      "elapsed_sec": 0.0402,
+      "shipper_rewards": [
+        41.4775,
+        93.9835
+      ],
+      "status": "OK",
+      "wall_sec": 0.04
+    }
+  ]
+}
